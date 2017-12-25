@@ -1,0 +1,10 @@
+The enclosure is designed in (Autodesk Fusion 360)[https://www.autodesk.com/products/fusion-360/overview]. This is a commercial application with a free license for makers. You can access this model (from Autodesk's site)[http://a360.co/2l8xXPH}, (open the archived model)[todo] or (print the stl files)[todo] directly.
+
+![3D render of Mini Arcade Timer enclosure](https://github.com/joaroyen/arcade-kitchen-timer/blob/master/docs/img/Mini_Enclosure_Render.png)
+
+This is a 2 body model enclosing [PCB](todo), and featuring support for 3 buttons, 2 * AA batteries, rubber feet, hex screws with insets and Allen key for opening the enclosure.
+![3D render of Mini Arcade Timer enclosure - Open](https://github.com/joaroyen/arcade-kitchen-timer/blob/master/docs/img/Mini_Enclosure_Render_Open.png)
+
+The stl files should be fine if you have the same components as me and a printer with the same tolerances as my [Original Prusa i3 MK2S](https://shop.prusa3d.com/en/3d-printers/59-original-prusa-i3-mk2-kit.html), but you can tweak the model parameters of the Fusion 360 modes to fit your parts and your printer. Keep in mind that you can print cutouts of the model using your slicer to test tolerances before printing the whole model.
+oic
+The bottom part do not need any support during 3D printing, but the top part require support under the frame for the display. I use the Prusa3D Slic3r by default, but when support is required, I prefer Simplify 3D to add manual support. I've included the Simplify 3D factory file if you have that application, but adding support can be implemented using your slicer of choice.
