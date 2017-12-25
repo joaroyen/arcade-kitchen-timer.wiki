@@ -1,0 +1,10 @@
+Welcome to the arcade-kitchen-timer wiki!
+
+The Arcade Kitchen Timer Mini is my first attempt at designing and developing a product using electronics, programming and 3D modelling. This wiki is not a comprehensive resource, but should provide enough information to get you going if you want to build something like this yourself.
+
+Each of these sections explains the tools I've used and a brief description of the assets required to build that part:
+[[Electronics]]
+[[Software]]
+[[Enclosure]]
+
+> I've started this project wanting to use some arcade buttons that I had lying around but the sheer size of the completed timer was too big to fit on my kitchen bench. I've therefore scaled it down to a more suitable form factor, and that is why this is the documentation for the "Mini" model. 
