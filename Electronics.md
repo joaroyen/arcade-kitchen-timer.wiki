@@ -1,4 +1,4 @@
-Learning electronics was my main motivation for starting this project. And even as basic as this circuit is, I had fun getting the boost converter to work and save a bit of standby power by cutting power to the display by leveraging the fact that the load pin is high most of the time when the display is in use.
+Learning electronics was my main motivation for starting this project. And even as basic as this circuit is, I had fun getting the boost converter to work and save a bit of standby power by cutting power to the display by leveraging the fact that the load pin is high most of the time when the display is in use. This don't work while programming the chip, and I had to add a jumper that must be moved from JP_RUN to JP_PROG when the ATTiny programmer is connected.
 
 I've used free makers edition of Autodesk Eagle to design the circuit and the [Eagle files are available here](https://github.com/joaroyen/arcade-kitchen-timer/tree/master/electronics).
 
