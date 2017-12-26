@@ -1,4 +1,6 @@
-Learning electronics was my main motivation for starting this project. And even as basic as this circuit is, I had fun getting the boost converter to work and save a bit of standby power by cutting power to the display by leveraging the fact that the load pin is at 1 most of the time when the display is in use.
+Learning electronics was my main motivation for starting this project. And even as basic as this circuit is, I had fun getting the boost converter to work and save a bit of standby power by cutting power to the display by leveraging the fact that the load pin is high most of the time when the display is in use.
+
+I've used free makers edition of Autodesk Eagle to design the circuit and the [Eagle files are available here](https://github.com/joaroyen/arcade-kitchen-timer/tree/master/electronics).
 
 Please keep in mind that this is a noob's first attempt at designing and building an electronic circuit, and there are probably still some issues in this design (ie. the footprint of C2 is a bit too small, and I would like to have a bit more clearance around the MAX756 and ATTiny85 chips).
 ![Mini schematic](https://github.com/joaroyen/arcade-kitchen-timer/raw/master/docs/img/Mini_Electronics_Schematic.png)
