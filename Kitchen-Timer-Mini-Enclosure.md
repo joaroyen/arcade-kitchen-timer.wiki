@@ -8,5 +8,5 @@ This is a 2 body model enclosing [PCB](todo), and featuring support for 3 button
 The stl files should be fine if you have the same components as me and a printer with the same tolerances as my [Original Prusa i3 MK2S](https://shop.prusa3d.com/en/3d-printers/59-original-prusa-i3-mk2-kit.html), but you can tweak the model parameters of the Fusion 360 modes to fit your parts and your printer. Keep in mind that you can print cutouts of the model using your slicer to test tolerances before printing the whole model.
 
 
-The bottom part do not need any support during 3D printing, but the top part require support under the frame for the display. I use the Prusa3D Slic3r by default, but when support is required, I prefer Simplify 3D to add manual support. This screen shot from Simplify 3D shows the support in red under the display frame:
+The bottom part do not need any support during 3D printing, but the top part require support under the frame for the display. I use the Prusa3D Slic3r by default, but when support is required, I prefer Simplify 3D to add manual support. This screenshot from Simplify 3D shows the support in red under the display frame:
 ![Enclosure top 3D print support](https://github.com/joaroyen/arcade-kitchen-timer/blob/master/docs/img/Mini_Enclosure_Top_Support.png)
