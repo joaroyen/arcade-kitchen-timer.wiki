@@ -9,3 +9,4 @@ I've switched around some of the connections between the display controller and 
 
 Here is the 2-layer PCB with through-hole components:
 ![Mini PCB](https://github.com/joaroyen/arcade-kitchen-timer/raw/master/docs/img/Mini_Electronics_Board.png)
+4-digit 7-segment display and buzzer is mounted on the bottom side of the board.
