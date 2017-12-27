@@ -5,7 +5,7 @@ The enclosure is designed in [Autodesk Fusion 360](https://www.autodesk.com/prod
 
 ![3D render of Mini Arcade Timer enclosure](https://github.com/joaroyen/arcade-kitchen-timer/blob/master/docs/img/Mini_Enclosure_Render.png)
 
-This is a 2 body model enclosing [PCB](todo), and featuring support for 3 buttons, 2 * AA batteries, rubber feet, 3x50 mm screws with insets and Allen key for opening the enclosure.
+This is a two part model enclosing the [PCB](https://github.com/joaroyen/arcade-kitchen-timer/tree/master/electronics), and featuring support for 3 push buttons, 2 * AA batteries, rubber feet, 3x50 mm screws with insets and Allen key for opening the enclosure.
 ![3D render of Mini Arcade Timer enclosure - Open](https://github.com/joaroyen/arcade-kitchen-timer/blob/master/docs/img/Mini_Enclosure_Render_Open.png)
 
 The stl files should be fine if you have the same components as me and a printer with the same tolerances as my [Original Prusa i3 MK2S](https://shop.prusa3d.com/en/3d-printers/59-original-prusa-i3-mk2-kit.html), but you can tweak the model parameters of the Fusion 360 modes to fit your parts and your printer. Keep in mind that you can print cutouts of the model using your slicer to test tolerances before printing the whole model.
