@@ -11,4 +11,4 @@ Each of these sections explains the tools I've used and a brief description of t
 
 I've also documented some [[Lab Notes]] with a little bit history of the project and bits and pieces of information that may be of interest.
 
-> PS: Don't expect much activity in this repository.
+> PS: Don't expect much activity in this repository after it is published.
