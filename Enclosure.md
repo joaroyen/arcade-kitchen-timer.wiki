@@ -13,3 +13,5 @@ The stl files should be fine if you have the same components as me and a printer
 
 The bottom part do not need any support during 3D printing, but the top part require support under the frame for the display. I use the Prusa3D Slic3r by default, but when support is required, I prefer Simplify 3D to add manual support. This screenshot from Simplify 3D shows the support in red under the display frame:
 ![Enclosure top 3D print support](https://github.com/joaroyen/arcade-kitchen-timer/blob/master/docs/img/Mini_Enclosure_Top_Support.png)
+
+Automatic support is not recommended on any of the parts because in my experience, the Prusa i3 MK2S do not need any other support than under the display to print fine. Auto support in both Slic3r and Simplify 3D added support in places that do not need them and it was difficult to remove cleanly.
