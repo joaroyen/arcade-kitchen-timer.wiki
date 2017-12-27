@@ -1,4 +1,7 @@
-The enclosure is designed in [Autodesk Fusion 360](https://www.autodesk.com/products/fusion-360/overview). This is a commercial application with a free license for makers. You can access this model [from Autodesk's site](http://a360.co/2l8xXPH), [open the archived model in Fusion 360](https://github.com/joaroyen/arcade-kitchen-timer/blob/master/enclosure/Mini%20Enclosure%20v9.f3d) or print the [top stl file](https://github.com/joaroyen/arcade-kitchen-timer/blob/master/enclosure/Enclosure%20Top.stl) and [case stl file](https://github.com/joaroyen/arcade-kitchen-timer/blob/master/enclosure/Enclosure%20Case.stl).
+The enclosure is designed in [Autodesk Fusion 360](https://www.autodesk.com/products/fusion-360/overview). This is a commercial application with a free license for makers. You can access this model
+* [from Autodesk's site](http://a360.co/2l8xXPH)
+* [open the archived model in Fusion 360](https://github.com/joaroyen/arcade-kitchen-timer/blob/master/enclosure/Mini%20Enclosure%20v9.f3d)
+* print the [top stl file](https://github.com/joaroyen/arcade-kitchen-timer/blob/master/enclosure/Enclosure%20Top.stl) and [case stl file](https://github.com/joaroyen/arcade-kitchen-timer/blob/master/enclosure/Enclosure%20Case.stl).
 
 ![3D render of Mini Arcade Timer enclosure](https://github.com/joaroyen/arcade-kitchen-timer/blob/master/docs/img/Mini_Enclosure_Render.png)
 
