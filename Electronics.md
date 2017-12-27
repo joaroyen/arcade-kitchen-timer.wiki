@@ -7,4 +7,5 @@ Please keep in mind that this is a noob's first attempt at designing and buildin
 
 I've switched around some of the connections between the display controller and the display do to make routing easier. This is compensated in software to light the correct segments for each digit.
 
+Here is the 2-layer PCB with through-hole components:
 ![Mini PCB](https://github.com/joaroyen/arcade-kitchen-timer/raw/master/docs/img/Mini_Electronics_Board.png)
