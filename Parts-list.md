@@ -9,6 +9,20 @@ Here is the complete list of all of the parts I've used to build one Arcade Kitc
   You need this to upload sketches to the ATTiny85. [USBASP 2.0](https://www.ebay.com/itm/10-Pin-Convert-Standard-6-Pin-Adapter-Board-USBASP-USBISP-AVR-Programmer-USB-/311565595115?hash=item488ac1b1eb) programmers are cheaper alternatives as long you have the 10 to 6 pin adapter.
 
 ## Enclosure
+* x grams of filament for your 3D printer
+* [Hook-up Wire Spool Set - 22AWG Stranded-Core - 6 x 25ft](https://www.adafruit.com/product/3111)
+* [2x AA battery clips](https://www.ebay.com/itm/400899520657)
+
+  I couldn't find any dedicated battery clips, so I bought these and ripped the clips our of those enclosures.
+
+* [3x 12mm waterproof momentary push buttons](https://www.ebay.com/itm/201538126654)
+* [2x 50mm M3 Allen Hex Socket Cap Screw](https://www.ebay.com/itm/182022519670?var=482637707603)
+* [2x M3 Threaded Blind Rivet Nut Insert](https://www.ebay.com/itm/172433274004)
+* [2.5mm Allen key](https://www.ebay.com/itm/222548831665)
+* [4x 12.7x12.7 Self Adhesive Rubber Feet](https://www.ebay.com/itm/131988235938)
+* [Red Transparent PVC/Acetate Plastic Film](https://www.ebay.com/itm/172620608084)
+
+  This improve the contrast of the red 7-segment led display.
 
 ## Lab setup
 
@@ -24,15 +38,16 @@ These are the most important equipment I've bought for my lab (in addition to or
 
 * [Rigol DS1054Z](https://www.rigolna.com/products/digital-oscilloscopes/1000z/)
   
-  Very good starter oscilloscope due to it's modability |
+  Very good starter oscilloscope due to it's modability
 
 * [Fluke 87V](http://en-us.fluke.com/products/digital-multimeters/fluke-87v-digital-multimeter.html)
 
   When you need to measure both voltage and current at the same time. The new [EEVBlog 121GW Multimeter](https://www.kickstarter.com/projects/eevblog/eevblog-121gw-multimeter) should be a good alternative. The Kickstarter has ended, but it will be available from the EEVBlog once all of the Kickstarter supporters have gotten their meter.
 
-* [Atten 858D](https://www.youtube.com/watch?v=vva2t21sOAs)
+* [Atten 858D](https://www.ebay.com/itm/ATTEN-AT858D-Hot-Air-Gun-Soldering-Rework-Station-220V-New-Y-/152101736352?hash=item2369f84fa0)
 
-  Hot air rework station which also is nice for heat shrinking tubes.|
+  Hot air rework station which also is nice for heat shrinking tubes
+
 * [Stickvise PCB Vise](https://www.adafruit.com/product/3197)
 
   Blu Tack is a cheap and good alternative
