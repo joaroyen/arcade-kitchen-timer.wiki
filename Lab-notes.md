@@ -11,7 +11,33 @@ This is my first electronics project and I haven't been soldering much at all si
 
 These are a couple of eye openers that I had to discover for myself while working on this project.
 
-### Multiplexing display
+### Using breadboard for prototyping
+
+Breadboards are not created equal, and some of the cheap ones I bought fooled me multiple times by having bad connections on some of the pins. 
+
+### Multiplexing 7 segment displays using Arduino IO
+
+* I tried the feature rich 7-segment display controller library [SevSeg](https://github.com/DeanIsMe/SevSeg), but it resulted in visible flickering
+* Tried to write an optimized driver logic, but a faster implementation resulted in ghosting instead of flickering. 
+
+Until...
+
+* A noob moment when I realized that even if we talk about digital logic, transition between the two states are not immediate. Instead of having a clean implementation that:
+  1. Select next digit by disabling current and enabling next
+  2. Enable and disable segments representing that digit
+  3. Goto 1
+I of course had to enable the segments after the previous segment was disabled but before the next one was enabled.
+
+Here are two screenshots from my oscilloscope illustrating the issue. This is using a common diode (led low to enable) 4 digit 7 segment led, with the the two first digit selectors on channel 1 and 2 and the two first led segments on channel 3 and 4.
+
+Example with ghosting shows that I enable digit 2 (cyan) before turning off segment 2 (blue):
+![Visible ghosting](https://github.com/joaroyen/arcade-kitchen-timer/blob/master/docs/img/issue-display-ghosting.png)
+This is however how it has to be done by first disable digit 1, then turn the correct led segments on, and then enable digit 2:
+![No ghosting](https://github.com/joaroyen/arcade-kitchen-timer/blob/master/docs/img/issue-display-no-ghosting.png)
+
+
+Even without ghosting, I knew that using Arduino IO to drive the 4 digit 7 segment display was not the best option, and opted to use the MAX7219. That freed up a lot of IOs and I could run my project on an ATTiny85 :)
+
 
 ### Power consumption
 
