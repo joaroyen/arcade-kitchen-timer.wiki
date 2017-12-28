@@ -35,7 +35,7 @@ Here is the complete list of all of the parts I've used to build one Arcade Kitc
 
 * Frequency counter
 
-  I used the built in hardware counter in [Rigol DS1054Z](https://www.rigolna.com/products/digital-oscilloscopes/1000z/), but [EEVBlog BM235 Multimeter](http://www.eevblog.com/product/bm235-multimeter/) should be capable of frequency counting.
+  This is required to calibrate the ATTiny oscillator. I used the built in hardware counter in [Rigol DS1054Z](https://www.rigolna.com/products/digital-oscilloscopes/1000z/), but [EEVBlog BM235 Multimeter](http://www.eevblog.com/product/bm235-multimeter/) should be capable of frequency counting.
 
 ## Enclosure
 * ~110 grams of filament for your 3D printer
