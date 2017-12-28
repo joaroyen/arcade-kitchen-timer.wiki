@@ -4,8 +4,34 @@ I've started this project wanting to use some arcade buttons that I had lying ar
 This is my first electronics project and I haven't been soldering much at all since high school, and I opted to only use through whole components. That had some implications where the part I selected are not the most modern, and are not as energy efficient as I would like. As a matter of fact, trying to be smart about energy usage have been the most challenging and fun part of the project. 
 
 
-
 ## From breadboard to completed product
+
+I stared off by making multiple prototypes on breadboards. Having multiple breadboards for multiple experiments is highly recommended and don't skimp on the quality of the breadboards. I ended up using this three lane breadboard:
+![Breadboard](https://github.com/joaroyen/arcade-kitchen-timer/blob/master/docs/img/history-breadboard.jpg)
+
+The bottom part is the first working breadboard prototype, while the upper part is some leftovers after a previous experiment using the ATmega328. Notice that I've soldered the boost converter to a piece of protoboard because I was tired of recreating / moving all of those parts around to multiple bread boards.
+
+The next step was to create a more permanent prototype and this is the result:
+![Protoboard](https://github.com/joaroyen/arcade-kitchen-timer/blob/master/docs/img/history-protoboard.jpg)
+
+I've printed an enclosure that works, but the form factor is not what I wanted. The next step was therefore to design a PCB and this is revision 01:
+![PCB Revision 01](https://github.com/joaroyen/arcade-kitchen-timer/blob/master/docs/img/history-pcb-rev01.jpg)
+
+I was able to get this working, but it had a couple of issues:
+* I had switched two of the lines between ATTiny and the display driver in the schematic. This could be fixed in software, but the fix had a minor issue in that the lights were no longer turned on during programming (it is nice to see all lights turn on while programming the chip).
+* I did not include the component values on the silk screen, and had to look at the schematics while soldering the components to the board.
+* The display is not centered. This result in a larger enclosure than necessary to preserve symetry. 
+* It was too big. The horizontal length is not an issue but the width require a larger enclosure than necessary.
+
+I fixed these issues in revision 02 of the board, and here is the final result:
+![Arcade Kitchen Timer Mini](https://github.com/joaroyen/arcade-kitchen-timer/blob/master/docs/img/arcade-kitchen-timer-mini.jpg)
+
+Bottom part displaying rubber feed and compartment for Allen key:
+![Arcade Kitchen Timer Mini Bottom](https://github.com/joaroyen/arcade-kitchen-timer/blob/master/docs/img/arcade-kitchen-timer-mini-bottom.jpg)
+
+Open enclosure:
+![Arcade Kitchen Timer Mini Open](https://github.com/joaroyen/arcade-kitchen-timer/blob/master/docs/img/arcade-kitchen-timer-mini-open.jpg)
+
 
 ## Trial and errors
 
@@ -36,7 +62,7 @@ This is however how it has to be done by first disable digit 1, then turn the co
 ![No ghosting](https://github.com/joaroyen/arcade-kitchen-timer/blob/master/docs/img/issue-display-no-ghosting.png)
 
 
-Even without ghosting, I knew that using Arduino IO to drive the 4 digit 7 segment display was not the best option, and opted to use the MAX7219. That freed up a lot of IOs and I could run my project on an ATTiny85 :)
+Even without ghosting, I knew that using Arduino IO to drive the 4 digit 7 segment display was not the best option, and opted to use the MAX7219. That freed up a lot of IO pins and I could run my project on an ATTiny85.
 
 
 ### Power consumption
