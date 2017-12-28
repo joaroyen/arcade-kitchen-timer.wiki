@@ -7,6 +7,6 @@ Each of these sections explains the tools I've used and a brief description of t
 
 If you want to replicate this product using the above assets as is, you should acquire the same part as I've used in my build. See the [[Parts list]] for more details.
 
-I've also documented some [[Lab Notes]] with a little bit history of the project and bits and pieces of information that may be of interest.
+Before starting this project, I barely had any tools to build it at all, and I've made a list of the most important tools I've acquired for my [[Lab Setup]].  I've also documented some [[Lab Notes]] with a little bit history of the project and bits and pieces of information that may be of interest.
 
 > PS: Don't expect much activity in this repository after it is published.
