@@ -2,6 +2,29 @@ Here is the complete list of all of the parts I've used to build one Arcade Kitc
 
 ## Electronics
 
+* [ATTINY85-20P]()
+* [MAX756CPA]()
+* [MAX7219CNG]()
+* [3x Resistor 1K]()
+* [1x Resistor 10K]()
+* [2x Resistor 33K]()
+* [1x Resistor 68K]()
+* [1x Resistor 100K]()
+* [1x Resistor 1M]()
+* [1x Potentiometer 1K]()
+* [2x Ceramic Capasitor 0.1uF]()
+* [1x Ceramic Capasitor 10uF]()
+* [1x Electrolytic Capasitor 100uF]()
+* [1x Electrolytic Capacitor 220uF]()
+* [2x Transistor NPN 2N3904]()
+* [2x Diode 1N5817-B]()
+* [1x Inductor 22uH]()
+* [7-SEGMENT-4DIGIT-20MM Common Anode]()
+* [BUZZER-12MM]()
+* [MOLEX-1X2]()
+* [2x 1x2 header pins]()
+* [1x 2X3-SHROUDED]()
+
 ## Software
 
 * [USBtinyISP AVR Programmer](https://www.adafruit.com/product/46)
