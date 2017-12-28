@@ -39,4 +39,4 @@ These are the most important equipment I've bought for my lab (in addition to or
 
   Reference literature for anyone wanting to get into electronics
 
-Most of these items are very affordable, expect the Fluke which I bought because if you can't trust your multimeter, what can you really trust? I also bought a simple bench top power supply, but for my projects, I managed by a 9V AC to DC adapter and some regular 5V USB chargers.
+Most of these items are very affordable, expect the Fluke which I bought because if you can't trust your multimeter, what can you really trust? I also bought a simple bench top power supply, but for this project, I only had use for a 9V AC to DC adapter and some regular 5V USB chargers.
