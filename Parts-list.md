@@ -9,7 +9,7 @@ Here is the complete list of all of the parts I've used to build one Arcade Kitc
   You need this to upload sketches to the ATTiny85. [USBASP 2.0](https://www.ebay.com/itm/10-Pin-Convert-Standard-6-Pin-Adapter-Board-USBASP-USBISP-AVR-Programmer-USB-/311565595115?hash=item488ac1b1eb) programmers are cheaper alternatives as long you have the 10 to 6 pin adapter.
 
 ## Enclosure
-* x grams of filament for your 3D printer
+* ~110 grams of filament for your 3D printer
 * [Hook-up Wire Spool Set - 22AWG Stranded-Core - 6 x 25ft](https://www.adafruit.com/product/3111)
 * [2x AA battery clips](https://www.ebay.com/itm/400899520657)
 
@@ -20,6 +20,7 @@ Here is the complete list of all of the parts I've used to build one Arcade Kitc
 * [2x M3 Threaded Blind Rivet Nut Insert](https://www.ebay.com/itm/172433274004)
 * [2.5mm Allen key](https://www.ebay.com/itm/222548831665)
 * [4x 12.7x12.7 Self Adhesive Rubber Feet](https://www.ebay.com/itm/131988235938)
+* [Heat shrink sleeving tubing](https://www.ebay.com/itm/401462773594)
 * [Red Transparent PVC/Acetate Plastic Film](https://www.ebay.com/itm/172620608084)
 
   This improve the contrast of the red 7-segment led display.
