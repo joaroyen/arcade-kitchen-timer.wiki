@@ -29,9 +29,13 @@ Here is the complete list of all of the parts I've used to build one Arcade Kitc
 
 ## Software
 
-* [USBtinyISP AVR Programmer](https://www.adafruit.com/product/46)
+* AVR Programmer
 
-  You need this to upload sketches to the ATTiny85. [USBASP 2.0](https://www.ebay.com/itm/10-Pin-Convert-Standard-6-Pin-Adapter-Board-USBASP-USBISP-AVR-Programmer-USB-/311565595115?hash=item488ac1b1eb) programmers are cheaper alternatives as long you have the 10 to 6 pin adapter.
+  I used [USBtinyISP AVR Programmer](https://www.adafruit.com/product/46) to upload sketches to the ATTiny85. [USBASP 2.0](https://www.ebay.com/itm/311565595115) programmers are cheaper alternatives as long you have the 10 to 6 pin adapter.
+
+* Frequency counter
+
+  I used the built in hardware counter in [Rigol DS1054Z](https://www.rigolna.com/products/digital-oscilloscopes/1000z/), but [EEVBlog BM235 Multimeter](http://www.eevblog.com/product/bm235-multimeter/) should be capable of frequency counting.
 
 ## Enclosure
 * ~110 grams of filament for your 3D printer
