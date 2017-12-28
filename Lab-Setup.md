@@ -21,6 +21,8 @@ These are the most important equipment I've bought for my lab (in addition to or
 
   Hot air rework station which also is nice for heat shrinking tubes
 
+* [Large Solderless Breadboard](https://www.adafruit.com/product/443)
+
 * [Stickvise PCB Vise](https://www.adafruit.com/product/3197)
 
   Blu Tack is a cheap and good alternative
