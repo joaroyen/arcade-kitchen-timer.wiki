@@ -45,7 +45,7 @@ This sketch outputs a 10kHz square wave on pin PB4 is the same as the button inp
 
 ## Audio frequency tuning
 
-The cheap passive buzzers I bought works best at specific frequency (that is, they sound terrible expect some frequencies where they are able to carry a tone). To identify these frequencies, I made a modification of the sketch to beep once every second, increase and decrease frequency by using the +1 and +10 input buttons and output the frequency on the display. This source is available in the [spike/audio branch]().
+The cheap passive buzzers I bought works best at specific frequency (that is, they sound terrible expect some frequencies where they are able to carry a tone). To identify these frequencies, I made a modification of the sketch to beep once every second, increase and decrease frequency by using the +1 and +10 input buttons and output the frequency on the display. This source is available in the [spike/audio branch](https://github.com/joaroyen/arcade-kitchen-timer/tree/spike/audio).
 
 Update the AUDIO_FREQUENCY_* constants in Common.h with the values that works best for your buzzer.
 
