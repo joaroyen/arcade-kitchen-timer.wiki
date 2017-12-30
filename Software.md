@@ -5,7 +5,7 @@ The software for this device is structured as follows:
 
 | Class | Responsibility |
 | --- | --- |
-| Mini.ino | Setup, loop ans sleep cycle |
+| Mini.ino | Setup, loop and sleep cycle |
 | Common | Shared constants including the required value for oscillator calibration and tuned frequencies for the buzzer. See below. |
 | Timer | Manage the state of the application by knowing the timer the timer should elapse. |
 | Audio | Play tones on the buzzer at given times |
@@ -44,3 +44,7 @@ void loop() {}
 This sketch outputs a 10kHz square wave on pin PB4 is the same as the button input pin in my project. I probed this pin using the frequency counter in my oscilloscope, and the "binary search" principle to find the optimal value for OSCCAL. All of this was done while the kitchen timer was hooked up to the computer and uploading sketches with new values is pretty fast, but it is possible to improve this by using the buttons to increase and decrease the value.
 
 ## Audio frequency tuning
+
+The cheap passive buzzers I bought works best at specific frequency (that is, they sound terrible expect some frequencies where they are able to carry a tone). To identify these frequencies, I made a modification of the sketch to beep once every second, increase and decrease frequency by using the +1 and +10 input buttons and output the frequency on the display. This source is available in the [spike/audio branch]().
+
+Update the AUDIO_FREQUENCY_* constants in Common.h with the values that works best for your buzzer.
