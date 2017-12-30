@@ -48,3 +48,36 @@ This sketch outputs a 10kHz square wave on pin PB4 is the same as the button inp
 The cheap passive buzzers I bought works best at specific frequency (that is, they sound terrible expect some frequencies where they are able to carry a tone). To identify these frequencies, I made a modification of the sketch to beep once every second, increase and decrease frequency by using the +1 and +10 input buttons and output the frequency on the display. This source is available in the [spike/audio branch]().
 
 Update the AUDIO_FREQUENCY_* constants in Common.h with the values that works best for your buzzer.
+
+## Visual Studio Code
+
+The Arduino extension added a entry for the `c_cpp_properties.json` file to the `.gitignore` file because the paths is by default based on your user folder. I made some changes to this and added paths to more directories for include files, and I believe you can do something similar to improve intellisense in VS Code. 
+
+``` json
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${env:LOCALAPPDATA}\\Arduino15\\packages\\ATTinyCore\\hardware\\avr\\1.1.4\\cores\\tiny",
+                "${env:LOCALAPPDATA}\\Arduino15\\packages\\ATTinyCore\\hardware\\avr\\1.1.4\\variants\\tinyX5",
+                "${env:ProgramFiles(x86)}\\Arduino\\hardware\\tools\\avr\\avr\\include",
+                "${env:ProgramFiles(x86)}\\Arduino\\hardware\\tools\\avr\\lib\\gcc\\avr\\4.9.2\\include",
+                "${workspaceRoot}"
+            ],
+            "browse": {
+                "limitSymbolsToIncludedHeaders": false,
+                "path": [
+                    "${env:LOCALAPPDATA}\\Arduino15\\packages\\ATTinyCore\\hardware\\avr\\1.1.4\\cores\\tiny",
+                    "${env:LOCALAPPDATA}\\Arduino15\\packages\\ATTinyCore\\hardware\\avr\\1.1.4\\variants\\tinyX5",
+                    "${env:ProgramFiles(x86)}\\Arduino\\hardware\\tools\\avr\\avr\\include",
+                    "${env:ProgramFiles(x86)}\\Arduino\\hardware\\tools\\avr\\lib\\gcc\\avr\\4.9.2\\include",
+                    "${workspaceRoot}"
+                ]
+            },
+            "intelliSenseMode": "msvc-x64"
+        }
+    ],
+    "version": 3
+}
+```
