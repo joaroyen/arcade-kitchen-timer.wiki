@@ -51,7 +51,7 @@ Here is the complete list of all of the parts I've used to build one Arcade Kitc
 * [4x 12.7x12.7 Self Adhesive Rubber Feet](https://www.ebay.com/itm/131988235938)
 * [Heat shrink sleeving tubing](https://www.ebay.com/itm/401462773594)
 * [Red Transparent PVC/Acetate Plastic Film](https://www.ebay.com/itm/172620608084)
-* Super glue to fasten the nut inserts into the top body
 
   This improve the contrast of the red 7-segment led display.
 
+* Super glue to fasten the nut inserts into the top body
